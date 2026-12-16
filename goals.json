@@ -1,0 +1,86 @@
+{
+  "project": "My Strength Training Progression",
+  "start_date": "2026-12-17",
+  "cycle": { "sessions": 3, "days": 4 },
+  "planned_breaks": [
+    { "from": "2026-12-25", "to": "2026-12-27", "reason": "Trip" }
+  ],
+  "goals": [
+    {
+      "id": "G1",
+      "name": "Close the left/right trap gap (paused 12 kg KB shrug)",
+      "type": "gap",
+      "test": "paused_shrug_12kg",
+      "target": 1,
+      "unit": "reps",
+      "deadline": "2027-02-11"
+    },
+    {
+      "id": "G2",
+      "name": "Strict pull-ups (clean reps)",
+      "type": "test",
+      "test": "pullup_max",
+      "direction": "higher",
+      "target_delta": 3,
+      "unit": "reps",
+      "deadline": "2027-03-11"
+    },
+    {
+      "id": "G3",
+      "name": "Pike push-up clean reps (3-1-1 tempo)",
+      "type": "test",
+      "test": "pike_pushup_max",
+      "direction": "higher",
+      "target_delta": 2,
+      "unit": "reps",
+      "deadline": "2027-02-11"
+    },
+    {
+      "id": "G4",
+      "name": "Shoulder fatigue after shadow-boxing round 3 (0-10)",
+      "type": "test",
+      "test": "shadowbox_fatigue_round3",
+      "direction": "lower",
+      "target": 5,
+      "unit": "/10",
+      "deadline": "2027-02-11"
+    },
+    {
+      "id": "G5",
+      "name": "Shadow-boxing rounds done with fatigue 6 or less",
+      "type": "test",
+      "test": "shadowbox_rounds_ok",
+      "direction": "higher",
+      "target": 5,
+      "unit": "rounds",
+      "deadline": "2027-03-11"
+    },
+    {
+      "id": "G6",
+      "name": "Pistol squat reps per leg (weaker leg)",
+      "type": "test",
+      "test": "pistol_squat",
+      "side": "weaker",
+      "direction": "higher",
+      "target_delta": 3,
+      "unit": "reps",
+      "deadline": "2027-03-11"
+    },
+    {
+      "id": "G7",
+      "name": "Session consistency (push, pull, leg sessions done vs planned)",
+      "type": "adherence",
+      "target": 85,
+      "unit": "%",
+      "deadline": "2027-03-11"
+    },
+    {
+      "id": "G8",
+      "name": "Shoulder pain stays green",
+      "type": "pain",
+      "max_amber_28d": 2,
+      "max_red_28d": 0,
+      "deadline": "2027-03-11"
+    }
+  ]
+}
