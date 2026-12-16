@@ -1,0 +1,41 @@
+{
+ "ranks": [[1,"Recruit"],[5,"Private"],[10,"Corporal"],[15,"Sergeant"],[20,"Staff Sergeant"],[25,"Lieutenant"],[30,"Captain"],[35,"Major"],[40,"Commando"],[45,"Elite Operator"],[50,"Super Soldier"]],
+ "ladders": [
+  {"id":"pushup","name":"Push-ups","group":"Push","unit":"reps","shoulder":true,"match":["push-up","banded push-up"],"rungs":[
+   ["Wall push-up",3,10],["Incline push-up (bench)",3,10],["Push-up",1,1],["Push-up",3,5],["Push-up",3,10],["Push-up",5,10],["Push-up",5,20],
+   ["Banded push-up (heavy band)",4,12],["Feet-elevated push-up",4,12],["Archer push-up",3,6],["Pseudo-planche push-up",3,8],["One-arm push-up (assisted)",3,5],["One-arm push-up",3,3]]},
+  {"id":"pike","name":"Overhead push (pike)","group":"Push","unit":"reps","shoulder":true,"match":["pike"],"rungs":[
+   ["Pike push-up",3,5],["Pike push-up",4,6],["Pike push-up",4,8],["Pike push-up",4,10],["Feet-elevated pike push-up",4,6],["Feet-elevated pike push-up",4,10],
+   ["Wall handstand push-up (partial)",3,3],["Wall handstand push-up",3,5],["Wall handstand push-up",3,8]]},
+  {"id":"kbpress","name":"One-arm KB press","group":"Push","unit":"reps","shoulder":true,"match":["kb press"],"rungs":[
+   ["KB press 8 kg",3,8],["KB press 12 kg",3,6],["KB press 12 kg",3,10],["Slow KB press 12 kg (3 s down)",3,8],["Bottoms-up KB press 8 kg",3,5],["Bottoms-up KB press 12 kg",3,5]]},
+  {"id":"pullup","name":"Pull-ups","group":"Pull","unit":"reps","shoulder":true,"match":["pull-up"],"rungs":[
+   ["Dead hang (seconds)",3,20],["Band-assisted pull-up",3,5],["Pull-up",1,1],["Pull-up",3,3],["Pull-up",3,5],["Pull-up",4,6],["Pull-up",4,8],["Pull-up",4,10],
+   ["Pull-up",5,10],["Chest-to-bar pull-up",4,8],["Archer pull-up",3,5],["L-sit pull-up",3,6],["One-arm chin-up negative",3,3]]},
+  {"id":"row","name":"One-arm KB row","group":"Pull","unit":"reps","match":["kb row"],"rungs":[
+   ["KB row 8 kg",3,10],["KB row 12 kg",3,10],["KB row 12 kg",3,12],["KB row 12 kg",4,12],["Slow KB row 12 kg (3 s down)",4,12],["Heavy-band row",4,12],["Heavy-band row",4,15]]},
+  {"id":"deadlift","name":"Banded deadlift","group":"Pull","unit":"reps","match":["deadlift"],"rungs":[
+   ["Light-band deadlift",3,8],["Medium-band deadlift",3,8],["Heavy-band deadlift",3,8],["Heavy-band deadlift",4,8],["Double heavy-band deadlift",3,8],["Double heavy-band deadlift",4,8],["Single-leg band deadlift",3,6]]},
+  {"id":"shrug","name":"Trap shrug (weak-side builder)","group":"Pull","unit":"reps","shoulder":true,"match":["shrug"],"rungs":[
+   ["Paused KB shrug 12 kg",3,6],["Paused KB shrug 12 kg",3,8],["Paused KB shrug 12 kg",3,10],["Paused KB shrug 12 kg",3,12],["Heavy-band shrug",3,12],["Heavy-band shrug (3 s hold)",3,12]]},
+  {"id":"pistol","name":"Pistol squat","group":"Legs","unit":"reps","match":["pistol"],"rungs":[
+   ["Pistol to high bench",3,5],["Pistol to low bench",3,5],["Pistol to low bench",3,8],["Pistol squat",1,1],["Pistol squat",3,3],["Pistol squat",3,5],["Pistol squat",3,8],["Weighted pistol squat 8 kg",3,5]]},
+  {"id":"split","name":"Bulgarian split squat","group":"Legs","unit":"reps","match":["bulgarian"],"rungs":[
+   ["Bodyweight split squat",3,10],["Goblet split squat 8 kg",3,10],["Goblet split squat 12 kg",3,8],["Goblet split squat 12 kg",3,12],["Slow goblet split squat 12 kg",4,12],["Banded goblet split squat 12 kg",4,12]]},
+  {"id":"glute","name":"Hip thrust","group":"Legs","unit":"reps","match":["hip thrust"],"rungs":[
+   ["Bodyweight hip thrust",3,15],["KB hip thrust 12 kg",3,12],["KB hip thrust 12 kg",3,15],["KB hip thrust 12 kg",4,15],["Single-leg hip thrust",3,8],["Single-leg hip thrust",3,12],["Banded single-leg hip thrust",4,12]]},
+  {"id":"carry","name":"Suitcase carry (seconds)","group":"Legs","unit":"s","match":["suitcase"],"rungs":[
+   ["Suitcase carry 8 kg",3,30],["Suitcase carry 12 kg",3,30],["Suitcase carry 12 kg",3,40],["Suitcase carry 12 kg",3,60],["Suitcase carry 12 kg",4,60],["Farmer carry 12+8 kg",3,60],["Farmer carry 12+8 kg",4,90]]},
+  {"id":"jump","name":"Jump squat (power)","group":"Power","unit":"reps","match":["jump squat"],"rungs":[
+   ["Squat to toes-up",3,5],["Jump squat",3,5],["Jump squat",3,8],["Jump squat",3,10],["Low box jump",3,5],["Box jump",3,5],["Single-leg box jump",3,3]]},
+  {"id":"core","name":"Core hold (seconds)","group":"Core","unit":"s","match":["plank","hollow"],"rungs":[
+   ["Plank",3,30],["Plank",3,45],["Plank",3,60],["Hollow hold",3,20],["Hollow hold",3,30],["Hollow hold",3,45],["Hollow hold",3,60],["Hollow rock",3,20]]},
+  {"id":"boxing","name":"Shadow-boxing rounds (3 min)","group":"Conditioning","unit":"rounds","rep_equiv":6,"match":["punch","shadowbox"],"rungs":[
+   ["Shadow-boxing round",1,2],["Shadow-boxing round",1,3],["Shadow-boxing round",1,4],["Shadow-boxing round",1,5],["Shadow-boxing round",1,6],["Shadow-boxing round",1,8],["Shadow-boxing round",1,10]]},
+  {"id":"burpee","name":"Burpees (non-stop)","group":"Conditioning","unit":"reps","rep_equiv":0.4,"match":["burpee"],"rungs":[
+   ["Burpee",1,10],["Burpee",1,20],["Burpee",1,30],["Burpee",1,40],["Burpee",1,50],["Burpee",1,75],["Burpee",1,100]]},
+  {"id":"run","name":"Running (km without stopping)","group":"Conditioning","unit":"km","rep_equiv":12,"match":["run"],"rungs":[
+   ["Easy run",1,1],["Easy run",1,2],["Easy run",1,3],["Easy run",1,5],["Easy run",1,8],["Easy run",1,10]]}
+ ],
+ "physique_bf_targets": [25,22,20,18,16,14,12]
+}
