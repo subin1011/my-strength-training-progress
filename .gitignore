@@ -1,0 +1,5 @@
+# Personal data: keep out of git for now (will move to a database)
+gamify/users/
+gamify/report.html
+gamify/__pycache__/
+*.pyc
